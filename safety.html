@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disaster Safety - Kyoto Student Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 950px; margin: 0 auto; padding: 0 20px 20px; color: #2d3748; background: #f7fafc; }
+    
+    nav { background: #2d3748; padding: 12px 20px; border-radius: 0 0 8px 8px; margin-bottom: 25px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    nav a { color: #edf2f7; text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+    nav a:hover, nav a.active { color: #63b3ed; text-decoration: underline; }
+
+    .back-btn { display: inline-block; margin-bottom: 15px; color: #3182ce; text-decoration: none; font-weight: bold; }
+    h1 { color: #1a202c; border-bottom: 3px solid #3182ce; padding-bottom: 10px; margin-top: 0; }
+    
+    .content-box { background: #fff; padding: 25px; border-radius: 10px; border: 1px solid #e2e8f0; margin-bottom: 25px; }
+    h2 { color: #2b6cb0; margin-top: 0; }
+    ol, ul { padding-left: 20px; }
+
+    .contact-section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 25px; margin-bottom: 25px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+    .contact-section h2 { margin-top: 0; color: #2d3748; font-size: 1.4rem; border-bottom: 2px solid #edf2f7; padding-bottom: 10px; }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 15px; }
+    .contact-item h3 { margin: 0 0 8px 0; font-size: 1.05rem; color: #2b6cb0; }
+    .contact-item p, .contact-item ul { margin: 0; color: #4a5568; font-size: 0.95rem; }
+    .contact-item ul { padding-left: 18px; line-height: 1.7; }
+    .contact-item a { color: #3182ce; text-decoration: none; }
+    .map-container { margin-top: 20px; border-radius: 8px; overflow: hidden; border: 1px solid #e2e8f0; }
+    .map-container iframe { width: 100%; height: 280px; border: 0; }
+
+    footer { text-align: center; padding: 20px; color: #718096; font-size: 0.85rem; border-top: 1px solid #e2e8f0; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="campus.html">Campus Life</a>
+    <a href="commuting.html">Bicycle Commuting</a>
+    <a href="shopping.html">Supermarkets</a>
+    <a href="etiquette.html">Kyoto Etiquette</a>
+    <a href="safety.html" class="active">Disaster Safety</a>
+    <a href="exploration.html">Neighborhood Spots</a>
+  </nav>
+
+  <a href="index.html" class="back-btn">&larr; Back to Home</a>
+  <h1>Disaster Safety & Preparedness</h1>
+
+  <div class="content-box">
+    <h2>Earthquake Steps (Drop, Cover, Hold)</h2>
+    <ol>
+      <li>Protect your head under a sturdy desk or table.</li>
+      <li>Stay away from windows and heavy hanging fixtures.</li>
+      <li>Once shaking stops, turn off gas appliances and open doors to secure an exit route.</li>
+    </ol>
+  </div>
+
+  <div class="content-box">
+    <h2>Emergency Kit Checklist</h2>
+    <p>Keep a bag ready containing bottled water, non-perishable food, flashlights, portable power bank, basic first-aid supplies, and copies of your residence card.</p>
+  </div>
+
+  <section class="contact-section">
+    <h2>Contact & Campus Location</h2>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <h3>Address & Email</h3>
+        <p><strong>Campus:</strong> Kyoto Computer Grad School of Informatics (KCGI) - Hyakumanben Campus</p>
+        <p><strong>Address:</strong> 7 Tanaka Monzen-cho, Sakyo-ku, Kyoto 606-8225, Japan</p>
+        <p><strong>Email:</strong> <a href="mailto:st062657@m2.kcg.edu">st062657@m2.kcg.edu</a></p>
+      </div>
+      <div class="contact-item">
+        <h3>Persons to Contact</h3>
+        <ul>
+          <li>Islam Dilruba</li>
+          <li>Kanan Umme Kulsum</li>
+          <li>Sukumaran Adithya</li>
+          <li>Jahan Md Shah Imtiaz</li>
+          <li>Pilippu Hewa Tharindu Sahan Madusanka</li>
+          <li>Wijesundara Mudiyanselage Saman Kumara</li>
+          <li>Kanda Uda Gedara Saman Kumara Aberathna</li>
+          <li>Basnayake Mudiyanselage Tharaka Jayampathi Basnayake</li>
+        </ul>
+      </div>
+    </div>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.3828945410976!2d135.7766861!3d35.0296706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60010850a5a3a229%3A0x6b4fb6c12ba3dfbd!2sHyakumanben!5e0!3m2!1sen!2sjp!4v1710000000000!5m2!1sen!2sjp" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; Kyoto Computer Grad School of Informatics (KCGI) Student Project Group. Educational purposes only.</p>
+  </footer>
+
+</body>
+</html>
